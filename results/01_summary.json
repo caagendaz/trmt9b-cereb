@@ -1,0 +1,20 @@
+{
+  "n_genes_gtex": 57853,
+  "n_tissues": 68,
+  "cereb_col_used": "Brain_Cerebellum",
+  "trmt9b_cereb_tpm": 91.2174,
+  "trmt9b_cv": 3.09905703817051,
+  "n_cereb_enriched_5x": 4259,
+  "trmt9b_sensitive_codons": [
+    "AAA",
+    "AAG",
+    "AGA",
+    "AGG",
+    "CAA",
+    "CAG",
+    "GAA",
+    "GAG",
+    "GGA",
+    "GGG"
+  ]
+}

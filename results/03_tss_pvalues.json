@@ -1,0 +1,17 @@
+{
+  "Cerebellar-enriched_vs_Housekeeping": {
+    "U": 1923200.0,
+    "p_one_sided": 1.0,
+    "significant_alpha_0.05": false
+  },
+  "Cerebellar-enriched_vs_Cerebellar-depleted": {
+    "U": 662622.5,
+    "p_one_sided": 0.9956636857129747,
+    "significant_alpha_0.05": false
+  },
+  "Housekeeping_vs_Cerebellar-depleted": {
+    "U": 2059216.0,
+    "p_one_sided": 7.234930924629966e-33,
+    "significant_alpha_0.05": true
+  }
+}
